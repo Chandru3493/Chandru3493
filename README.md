@@ -66,8 +66,8 @@ I build automated, secure, and cost-efficient cloud infrastructure across **Micr
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Chandru3493&theme=github_dark&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chandru3493&theme=github_dark&hide_border=true&layout=compact" alt="Top Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Chandru3493&theme=github_dark&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Chandru3493&theme=github_dark&hide_border=true&layout=compact" alt="Top Languages" />
 </p>
 
 <p align="center">
