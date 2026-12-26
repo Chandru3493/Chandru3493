@@ -56,7 +56,7 @@ I build automated, secure, and cost-efficient cloud infrastructure across **Micr
 ## Highlights
 
 - **Hybrid & Landing Zones:** Azure Virtual Network Manager (IPAM), ExpressRoute, Site-to-Site VPN, AWS Transit Gateway, Private Endpoints, and Azure Front Door.
-- **Data & AI Platforms:** Databricks (Unity Catalog, Asset Bundles, Apps, Lakebase PostgreSQL), Azure AI Foundry / OpenAI with APIM load balancing, AI Gateway, and real-time CDC (Debezium, Event Hubs, AWS DMS).
+- **Data & AI Platforms:** Databricks (Model Serving, Asset Bundles, Apps, Lakebase PostgreSQL), Azure AI Foundry / OpenAI with APIM load balancing, AI Gateway, and real-time CDC (Debezium, Event Hubs, AWS DMS).
 - **CI/CD & DevSecOps:** Blue-green deployments, ~300-repo Azure DevOps to GitHub EMU migration, Black Duck Polaris (SAST), and Trivy container scanning.
 - **FinOps:** Reduced Azure cloud spend by **$40,000/month (£32,000+/month)** across multiple subscriptions via right-sizing, scheduling, and lifecycle policies.
 
